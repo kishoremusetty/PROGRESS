@@ -166,10 +166,3 @@ Please keep the `venv/` directory out of version control; the `.gitignore` alrea
 This project is released under the **Apache 2.0 License**. See `LICENSE` for details.
 
 ---
-
-## 📞 Contact
-
-- **Lead Architect**: Sohith Sai – `sohithsai@example.com`
-- **Project Repo**: <https://github.com/50hith-sai-sanaka/multiagent_knowledgegraph>
-
-Happy hacking! 🎉
